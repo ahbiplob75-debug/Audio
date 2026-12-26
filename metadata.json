@@ -1,0 +1,6 @@
+{
+  "name": "গল্পকথক স্টুডিও — গ্রামবাংলার ভয়েস ন্যারেশন",
+  "description": "বাংলাদেশের গ্রামের গল্প বলার ভঙ্গিতে আবেগঘন ভয়েস তৈরি, সরাসরি WAV ডাউনলোড এবং Google Sheets-এ স্ক্রিপ্ট সংরক্ষণ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

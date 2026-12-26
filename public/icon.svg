@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="গল্পকথক">
+  <rect width="512" height="512" rx="108" fill="#0F5132"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#F6F7F5" stroke-opacity="0.18" stroke-width="10"/>
+  <!-- Stylized lantern flame / microphone storytelling emblem -->
+  <rect x="218" y="136" width="76" height="148" rx="38" fill="#F6F7F5"/>
+  <path d="M168 242c0 48.6 39.4 88 88 88s88-39.4 88-88" fill="none" stroke="#F6F7F5" stroke-width="24" stroke-linecap="round"/>
+  <line x1="256" y1="330" x2="256" y2="386" stroke="#F6F7F5" stroke-width="24" stroke-linecap="round"/>
+  <line x1="202" y1="386" x2="310" y2="386" stroke="#F6F7F5" stroke-width="24" stroke-linecap="round"/>
+  <!-- Subtle brass storytelling spark accent -->
+  <circle cx="256" cy="204" r="14" fill="#8C6214"/>
+</svg>
