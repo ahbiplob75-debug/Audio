@@ -7,14 +7,16 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/Audio/',
     plugins: [
       react(),
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
+        injectRegister: 'auto',
         includeAssets: ['icon.svg', 'apple-touch-icon.png'],
         manifest: {
-          id: '/',
+          id: '/Audio/',
           name: 'গল্পকথক স্টুডিও — গ্রামবাংলার ভয়েস ন্যারেশন',
           short_name: 'গল্পকথক',
           description:
@@ -22,24 +24,41 @@ export default defineConfig(() => {
           theme_color: '#0F5132',
           background_color: '#F6F7F5',
           display: 'standalone',
+          display_override: ['window-controls-overlay', 'standalone', 'minimal-ui'],
+          orientation: 'portrait-primary',
+          categories: ['education', 'music', 'productivity', 'utilities'],
           lang: 'bn',
-          start_url: '/',
-          scope: '/',
+          start_url: '/Audio/',
+          scope: '/Audio/',
+          shortcuts: [
+            {
+              name: 'ভয়েস স্টুডিও',
+              short_name: 'স্টুডিও',
+              description: 'গল্পের ভয়েস তৈরি ও WAV ডাউনলোড করুন',
+              url: '/Audio/?view=studio',
+            },
+            {
+              name: 'Google Sheets',
+              short_name: 'Sheets',
+              description: 'গল্পের স্ক্রিপ্ট এবং শিট খুলুন',
+              url: '/Audio/?view=sheets',
+            },
+          ],
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/Audio/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/Audio/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/Audio/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',

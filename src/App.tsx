@@ -50,7 +50,10 @@ export default function App() {
   const [isLoggingIn, setIsLoggingIn] = useState(false);
   const [authNotice, setAuthNotice] = useState<string | null>(null);
 
-  const [route, setRoute] = useState<ActiveRoute>('landing');
+  const [route, setRoute] = useState<ActiveRoute>(() => {
+    const view = new URLSearchParams(window.location.search).get('view');
+    return view === 'studio' || view === 'sheets' ? view : 'landing';
+  });
   const [draft, setDraft] = useState<StudioDraftState>(INITIAL_DRAFT);
   const [generatedAudio, setGeneratedAudio] =
     useState<GeneratedAudioState | null>(null);

@@ -93,8 +93,8 @@ export const NARRATION_PRESETS: NarrationPreset[] = [
 ];
 
 export const HERO_COURTYARD_IMG =
-  '/src/assets/images/rural_bengal_courtyard_1798200890858.jpg';
+  `${import.meta.env.BASE_URL}src/assets/images/rural_bengal_courtyard_1798200890858.jpg`;
 export const SILVER_BANGLE_IMG =
-  '/src/assets/images/silver_bangle_story_1798200891632.jpg';
+  `${import.meta.env.BASE_URL}src/assets/images/silver_bangle_story_1798200891632.jpg`;
 
 export const SHEETS_SCOPES = ['https://www.googleapis.com/auth/spreadsheets'];
